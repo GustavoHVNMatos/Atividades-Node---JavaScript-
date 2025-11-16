@@ -1,0 +1,23 @@
+{
+  "name": "atividades-node---javascript-",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GustavoHVNMatos/Atividades-Node---JavaScript-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GustavoHVNMatos/Atividades-Node---JavaScript-/issues"
+  },
+  "homepage": "https://github.com/GustavoHVNMatos/Atividades-Node---JavaScript-#readme",
+  "description": "",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
